@@ -1,0 +1,410 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#gmailHeader {
+  cursor: pointer;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+
+body {
+  font-family: "Syne", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background-color: #1A1A1A;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1440px;
+  margin: auto;
+  padding: 33px 144px;
+}
+nav .box-for-img {
+  cursor: pointer;
+}
+nav .box-for-img .brand-logo {
+  width: 125px;
+  height: 22px;
+  padding: 0 144px;
+}
+nav div {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 44px;
+}
+nav div ul {
+  display: flex;
+  justify-content: flex-end;
+  list-style: none;
+  gap: 55px;
+}
+nav div ul li a {
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 100%;
+  opacity: 50%;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s;
+}
+nav div ul li a::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background-color: #0015d1;
+  transition: width 0.3s;
+}
+nav div ul li a:hover {
+  color: #0dffeb;
+}
+nav div ul li a:hover::before {
+  width: 100%;
+}
+nav div button {
+  padding: 15px 35px;
+  border: 2px solid rgba(255, 255, 255, 0.3019607843);
+  border-radius: 30px;
+  background-color: rgba(3, 3, 4, 0.5019607843);
+  color: #FFFFFF;
+  opacity: 80%;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 100%;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+nav div button:hover {
+  box-shadow: 0 0 25px #0015d1;
+  background-color: #FFFFFF;
+  color: #1A1A1A;
+}
+
+.header {
+  max-width: 1400px;
+  margin: auto;
+  padding: 191px;
+  text-align: center;
+}
+.header div {
+  margin-top: 250px;
+  width: 400px;
+  height: 100px;
+  border-radius: 100%;
+  filter: blur(100px);
+  margin-left: 1400px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  background-color: hsl(0, 0%, 100%);
+}
+.header h1 {
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 100%;
+  color: #FFFFFF;
+  z-index: 6;
+  text-align: center;
+  margin-bottom: 93px;
+}
+.header button {
+  padding: 24px 73px;
+  background-color: #FF9142;
+  border: 0px solid;
+  border-radius: 32.5px;
+  color: #F4F7FA;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 100%;
+  cursor: pointer;
+  transition: box-shadow 0.5s ease;
+}
+.header button:hover {
+  box-shadow: 0 0 25px orange;
+}
+
+.about {
+  max-width: 1400px;
+  margin: auto;
+  margin-bottom: 290px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.about .blur {
+  margin-top: 800px;
+  width: 500px;
+  height: 100px;
+  border-radius: 100%;
+  filter: blur(200px);
+  margin-left: 450px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  background-color: hsl(0, 0%, 100%);
+}
+.about div {
+  text-align: left;
+}
+.about div h1 {
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 100%;
+}
+.about div p {
+  color: #A8A8A8;
+  font-size: 18px;
+  line-height: 154%;
+  font-weight: 400;
+}
+.about div button {
+  margin-top: 76px;
+  padding: 20px 50px;
+  background-color: #FF9142;
+  border: 0px solid;
+  border-radius: 47px;
+  color: #F4F7FA;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 100%;
+  cursor: pointer;
+  transition: box-shadow 0.5s ease;
+}
+.about div button:hover {
+  box-shadow: 0 0 25px orange;
+}
+
+.projects {
+  display: grid;
+  text-align: center;
+  max-width: 1400px;
+  margin: auto;
+  margin-bottom: 166px;
+}
+.projects .blur {
+  margin-top: 1600px;
+  width: 340px;
+  height: 100px;
+  border-radius: 100%;
+  filter: blur(200px);
+  margin-left: 1000px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  background-color: hsl(0, 0%, 100%);
+}
+.projects .title {
+  font-size: 64px;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  line-height: 100%;
+  position: relative;
+  display: inline-block;
+  color: #FFFFFF;
+}
+.projects .title::after {
+  content: "";
+  width: 60%;
+  height: 4px;
+  background: orange;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.projects .explore-btn {
+  margin: auto;
+  width: 242px;
+  display: inline-block;
+  margin-top: 54px;
+  padding: 24px 45px;
+  border: 1px solid #FF9142;
+  color: white;
+  border-radius: 32.5px;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.3s;
+}
+.projects .explore-btn::before {
+  content: "→";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: transform 0.3s;
+}
+.projects .explore-btn:hover {
+  background: orange;
+  color: #000;
+}
+.projects .explore-btn:hover::before {
+  transform: translateY(-50%) translateX(5px);
+}
+.projects .projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+  padding: 0 1rem;
+}
+.projects .project-card {
+  background: #1e1e1e;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.4s ease, box-shadow 0.4s;
+  position: relative;
+  cursor: pointer;
+}
+.projects .project-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent 60%, rgba(255, 165, 0, 0.3));
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.projects .project-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+.projects .project-card:hover::before {
+  opacity: 1;
+}
+.projects .project-card img {
+  width: 100%;
+  height: auto;
+}
+.projects .project-card .project-info {
+  padding: 1rem;
+  text-align: left;
+}
+.projects .project-card .project-info h3 {
+  margin-bottom: 0.5rem;
+  position: relative;
+  color: #FFFFFF;
+}
+.projects .project-card .project-info h3::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  background: orange;
+  margin-top: 0.3rem;
+}
+.projects .project-card .project-info p {
+  font-size: 0.9rem;
+  color: #aaa;
+}
+.projects .project-card .project-info p strong {
+  color: #fff;
+}
+
+.testimonial {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 1400px;
+  margin: auto;
+  margin-bottom: 120px;
+}
+.testimonial div h1 {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 100%;
+  color: #FFFFFF;
+}
+.testimonial div p {
+  margin-top: 44px;
+  color: #949494;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 100%;
+}
+.testimonial div h3 {
+  margin-top: 14px;
+  font-size: 24px;
+  color: #FFFFFF;
+  font-weight: 700;
+  line-height: 100%;
+}
+
+footer {
+  padding: 100px;
+  text-align: center;
+  margin: auto;
+  background-color: #131313;
+}
+footer .container-footer {
+  max-width: 1400px;
+  margin: auto;
+}
+footer .container-footer h3 {
+  color: #FF9142;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 100%;
+  margin-bottom: 50px;
+}
+footer .container-footer #gmailHeader {
+  color: #FFFFFF;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 100%;
+  transition: all 0.3s ease;
+}
+footer .container-footer #gmailHeader:hover {
+  cursor: pointer;
+  color: #FF9142;
+}
+footer .container-footer .info-company {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: left;
+  padding: 207px;
+}
+footer .container-footer .info-company .logo-b {
+  cursor: pointer;
+  width: 241px;
+  height: 43px;
+}
+footer .container-footer .info-company h3 {
+  color: #FFFFFF;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 100%;
+  cursor: pointer;
+}
+footer .container-footer .info-company h3 p {
+  margin-bottom: 20px;
+}
+footer .container-footer .info-company h3 .links {
+  display: flex;
+  gap: 20px;
+}
+footer .container-footer .info-company h3 .links img {
+  width: 40px;
+  height: 40px;
+}
+footer .container-footer div h3 {
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+}/*# sourceMappingURL=styleplus.css.map */
